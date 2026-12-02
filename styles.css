@@ -32,13 +32,12 @@ button{font:inherit;color:inherit;cursor:pointer}
 svg use{pointer-events:none}
 
 /* ---------- Logo ---------- */
-.logo{display:inline-flex;align-items:center;gap:8px;text-decoration:none;line-height:1}
-.logo>svg{width:52px;height:44px;flex:none;overflow:visible}
-.logo__txt{display:flex;flex-direction:column;gap:3px}
-.logo__name{font-family:var(--f-s);font-weight:700;font-size:1.85rem;color:var(--pink);-webkit-text-stroke:3px #fff;paint-order:stroke fill;line-height:.9}
-.logo small{font:700 .62rem/1 var(--f-b);letter-spacing:.22em;color:var(--ink)}
-.logo--foot .logo__name{-webkit-text-stroke:3px #fff}
+.logo{display:inline-flex;align-items:center;text-decoration:none;line-height:1}
+.logo__img{display:block;width:auto;max-width:none;height:56px;transition:height .3s}
+.logo--foot{padding:10px 16px;border-radius:18px;background:#fff}
+.logo--foot .logo__img{height:60px}
 .logo--pass{flex:none}
+.logo--pass .logo__img{height:60px}
 
 /* ---------- Botones ---------- */
 .btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 26px;border-radius:999px;border:0;background:var(--pink);color:#fff;font:700 1rem/1.1 var(--f-b);text-decoration:none;box-shadow:0 14px 30px -12px rgba(229,18,125,.7);transition:transform .35s var(--ease),background .25s,box-shadow .25s}
@@ -65,11 +64,9 @@ svg use{pointer-events:none}
 .ld__ring>svg:first-child{transform:rotate(-90deg)}
 .ld__track{fill:none;stroke:rgba(29,168,236,.2);stroke-width:5}
 .ld__bar{fill:none;stroke:var(--pink);stroke-width:5;stroke-linecap:round;stroke-dasharray:213.6;stroke-dashoffset:213.6}
-.ld__mark{position:absolute;inset:22%;width:56%;height:56%}
-.ld__info{display:flex;flex-direction:column;gap:4px}
-.ld__sub{font:700 .6rem/1 var(--f-b);letter-spacing:.22em;color:var(--ink)}
-.ld__count{margin-top:8px;color:var(--purple)}
-.ld__count b{font-size:1.5rem;letter-spacing:.04em}
+.ld__logo{flex:1;min-width:0;width:100%;height:auto}
+.ld__count{position:absolute;inset:0;display:flex;flex-wrap:wrap;align-content:center;align-items:baseline;justify-content:center;white-space:nowrap;color:var(--purple);line-height:1;letter-spacing:0}
+.ld__count b{font-size:1.15rem;letter-spacing:0}
 .ld__perf{position:absolute;right:62px;top:12px;bottom:12px;border-left:2px dashed rgba(91,45,126,.2);display:none}
 .ld__route{display:flex;align-items:center;gap:12px;color:var(--purple)}
 .ld__arc{position:relative;width:min(300px,52vw);height:60px;border-bottom:0}
@@ -89,8 +86,9 @@ svg use{pointer-events:none}
 .hdr{position:fixed;top:0;left:0;right:0;z-index:80;transition:padding .3s,background .3s,box-shadow .3s;padding:10px 0;background:rgba(255,255,255,.7);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 rgba(23,20,58,.06)}
 .hdr.is-small{padding:4px 0;background:rgba(255,255,255,.82);box-shadow:0 10px 30px -20px rgba(46,22,80,.5)}
 .hdr__in{width:min(1240px,100% - 28px);margin-inline:auto;display:flex;align-items:center;justify-content:space-between;gap:14px}
-.hdr .logo>svg{width:50px;height:42px}
-.hdr .logo__name{font-size:1.65rem}
+.hdr .logo{padding:4px 8px;margin:-4px -8px;border-radius:14px;transition:background .3s}
+.hdr .logo__img{height:56px}
+.hdr.is-small .logo__img{height:46px}
 .hdr__nav,.hdr__cta{display:none}
 .burger{width:46px;height:46px;border-radius:14px;border:0;background:rgba(255,255,255,.8);display:grid;place-content:center;gap:5px;box-shadow:0 0 0 1.5px rgba(23,20,58,.08) inset}
 .burger i{display:block;width:22px;height:2.5px;border-radius:2px;background:var(--ink);transition:transform .35s var(--ease),opacity .2s}
@@ -105,8 +103,7 @@ svg use{pointer-events:none}
 .menu-open .menu nav a,.menu-open .menu .btn{opacity:1;transform:none}
 .menu .btn{align-self:flex-start}
 .menu-open .hdr{background:transparent;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
-.menu-open .hdr .logo__name{-webkit-text-stroke:3px #fff}
-.menu-open .hdr .logo small{color:#fff}
+.menu-open .hdr .logo{background:#fff}
 
 /* ---------- Revelado ---------- */
 /* El estado oculto solo existe cuando script.js ya está corriendo (clase rev) */
@@ -450,9 +447,9 @@ h3{font:700 1.4rem/1.2 var(--f-h);letter-spacing:-.02em}
 .err{min-height:0;color:#FFE1E1;font-weight:700;font-size:.82rem}
 .row2{display:grid;grid-template-columns:2fr 1fr;gap:12px}
 .form__st{min-height:1.2em;font-size:.9rem;font-weight:700;color:#FFE9F4}
-.pass{position:relative;background:#fff;color:var(--ink);border-radius:28px;padding:26px;box-shadow:0 30px 60px -30px rgba(0,0,0,.6);display:flex;flex-direction:column;gap:18px;-webkit-mask:radial-gradient(circle 14px at 0 118px,#0000 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 14px at 100% 118px,#0000 98%,#000) right/51% 100% no-repeat;mask:radial-gradient(circle 14px at 0 118px,#0000 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 14px at 100% 118px,#0000 98%,#000) right/51% 100% no-repeat}
-.pass__top{display:flex;flex-direction:column;gap:14px;color:var(--purple);padding-bottom:8px;min-height:92px}
-.perf--h{position:absolute;left:20px;right:20px;top:118px;bottom:auto}
+.pass{position:relative;background:#fff;color:var(--ink);border-radius:28px;padding:26px;box-shadow:0 30px 60px -30px rgba(0,0,0,.6);display:flex;flex-direction:column;gap:18px;-webkit-mask:radial-gradient(circle 14px at 0 130px,#0000 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 14px at 100% 130px,#0000 98%,#000) right/51% 100% no-repeat;mask:radial-gradient(circle 14px at 0 130px,#0000 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 14px at 100% 130px,#0000 98%,#000) right/51% 100% no-repeat}
+.pass__top{display:flex;flex-direction:column;gap:14px;color:var(--purple);padding-bottom:8px;min-height:104px}
+.perf--h{position:absolute;left:20px;right:20px;top:130px;bottom:auto}
 .pass__list{display:flex;flex-direction:column;gap:16px;margin-top:10px}
 .pass__list li{display:flex;gap:14px;align-items:flex-start}
 .pass__list svg{width:26px;height:26px;color:var(--pink);flex:none;margin-top:3px}
@@ -471,7 +468,6 @@ h3{font:700 1.4rem/1.2 var(--f-h);letter-spacing:-.02em}
 .foot__fly{position:absolute;top:0;left:0;right:0;height:30px}
 .foot__fly svg{top:6px;width:20px;height:20px;color:rgba(255,255,255,.4)}
 .foot__grid{display:grid;gap:30px}
-.foot .logo small{color:#fff}
 .foot__addr{margin-top:14px;color:rgba(255,255,255,.7);max-width:34ch;font-size:.95rem}
 .foot__nav{display:flex;flex-wrap:wrap;gap:8px 20px}
 .foot__nav a{text-decoration:none;color:rgba(255,255,255,.85);font-weight:700}

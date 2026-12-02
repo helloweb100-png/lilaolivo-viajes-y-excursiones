@@ -13,7 +13,9 @@
 <meta property="og:description" content="Paquetes todo incluido, hoteles, tours, circuitos y boletos de autobús. Tú eliges el destino; nosotros armamos el resto.">
 <meta property="og:image" content="assets/img/vallarta-playa.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%231DA8EC'/%3E%3Cstop offset='1' stop-color='%230B4DA2'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='50' cy='52' r='38' fill='url(%23g)' stroke='white' stroke-width='3'/%3E%3Cpath d='M18 70 C30 92 70 92 92 58' fill='none' stroke='%235B2D7E' stroke-width='8' stroke-linecap='round'/%3E%3Cpath d='M92 40 L72 52 L92 64 L86 52 Z' fill='%23E5127D'/%3E%3C/svg%3E">
+<link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
+<link rel="apple-touch-icon" href="assets/favicon-192.png">
 <script>document.documentElement.classList.add('js');</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -42,20 +44,8 @@
 <!-- ============ SPRITE SVG ============ -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <defs>
-    <linearGradient id="lo-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1DA8EC"/><stop offset="1" stop-color="#0B4DA2"/></linearGradient>
     <linearGradient id="lo-s" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E5127D"/><stop offset="1" stop-color="#5B2D7E"/></linearGradient>
   </defs>
-  <symbol id="lo-mark" viewBox="0 0 120 100">
-    <circle cx="56" cy="52" r="34" fill="url(#lo-g)" stroke="#fff" stroke-width="1.5"/>
-    <ellipse cx="46" cy="38" rx="18" ry="10" fill="#fff" opacity=".18" transform="rotate(-24 46 38)"/>
-    <path d="M30 20 C4 40 8 82 46 92 C78 100 104 84 110 60 C100 80 76 90 52 84 C24 76 14 48 30 20 Z" fill="#5B2D7E"/>
-    <g transform="translate(106 54) rotate(-12)" fill="#5B2D7E">
-      <path d="M-13 -2.4 L7 -2.4 Q13 0 7 2.4 L-13 2.4 Z"/>
-      <path d="M-2 -2 L-8 -13 L-4.5 -13 L5 -2 Z"/>
-      <path d="M-2 2 L-8 13 L-4.5 13 L5 2 Z"/>
-      <path d="M-13 -2 L-16 -7 L-13 -7 L-9 -2 Z"/>
-    </g>
-  </symbol>
   <symbol id="i-plane" viewBox="0 0 24 24"><path fill="currentColor" d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/></symbol>
   <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2a9.93 9.93 0 0 0-8.5 15.05L2 22l5.08-1.5A9.94 9.94 0 1 0 12.04 2zm0 1.8a8.13 8.13 0 1 1-4.2 15.1l-.3-.18-3 .88.9-2.92-.2-.31A8.12 8.12 0 0 1 12.04 3.8zM8.7 7.5c-.2 0-.5.07-.75.35-.26.28-1 1-1 2.4s1.02 2.78 1.17 2.97c.14.2 2 3.2 4.9 4.36 2.4.95 2.9.76 3.4.72.52-.05 1.68-.68 1.92-1.35.23-.67.23-1.25.16-1.37-.07-.12-.26-.2-.55-.33-.28-.15-1.67-.83-1.93-.92-.26-.1-.45-.14-.64.14-.19.28-.73.92-.9 1.1-.16.2-.33.22-.6.07-.3-.14-1.2-.44-2.28-1.4-.84-.75-1.4-1.67-1.57-1.95-.16-.28-.02-.43.12-.58.13-.13.3-.33.43-.5.14-.17.19-.28.28-.47.1-.19.05-.35-.02-.5-.07-.14-.64-1.55-.88-2.12-.23-.55-.47-.48-.64-.49z"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
@@ -69,13 +59,9 @@
   <div class="ld__card">
     <div class="ld__ring">
       <svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="34" class="ld__track"/><circle cx="40" cy="40" r="34" class="ld__bar" id="ldBar"/></svg>
-      <svg class="ld__mark" viewBox="0 0 120 100" aria-hidden="true"><use href="#lo-mark"/></svg>
+      <span class="ld__count mono"><b id="ldNum">000</b>%</span>
     </div>
-    <div class="ld__info">
-      <span class="logo__name">Lila Olivo</span>
-      <span class="ld__sub">AGENCIA DE VIAJES</span>
-      <span class="ld__count mono"><b id="ldNum">000</b> %</span>
-    </div>
+    <img class="ld__logo" src="assets/logo-lila-olivo.webp" width="1200" height="549" alt="">
     <i class="ld__perf" aria-hidden="true"></i>
   </div>
   <div class="ld__route" aria-hidden="true">
@@ -103,8 +89,7 @@
 <header class="hdr" id="hdr">
   <div class="hdr__in">
     <a class="logo" href="#inicio" aria-label="Lila Olivo Viajes y Excursiones, inicio">
-      <svg viewBox="0 0 120 100" aria-hidden="true"><use href="#lo-mark"/></svg>
-      <span class="logo__txt"><span class="logo__name">Lila Olivo</span><small>AGENCIA DE VIAJES</small></span>
+      <img class="logo__img" src="assets/logo-lila-olivo.webp" width="1200" height="549" alt="Lila Olivo Viajes y Excursiones">
     </a>
     <nav class="hdr__nav" aria-label="Principal">
       <a href="#servicios">Servicios</a>
@@ -597,7 +582,7 @@
       <aside class="pass" data-reveal style="--i:1" aria-label="Datos de contacto">
         <div class="pass__top">
           <span class="mono">PASE DE ABORDAR · CONTACTO</span>
-          <div class="logo logo--pass"><svg viewBox="0 0 120 100" aria-hidden="true"><use href="#lo-mark"/></svg><span class="logo__txt"><span class="logo__name">Lila Olivo</span><small>AGENCIA DE VIAJES</small></span></div>
+          <div class="logo logo--pass"><img class="logo__img" src="assets/logo-lila-olivo.webp" width="1200" height="549" alt="Lila Olivo Viajes y Excursiones"></div>
         </div>
         <i class="perf perf--h" aria-hidden="true"></i>
         <ul class="pass__list">
@@ -621,7 +606,7 @@
   <div class="foot__fly" aria-hidden="true"><svg style="--s:18s;--dl:0s"><use href="#i-plane"/></svg><svg style="--s:26s;--dl:-9s"><use href="#i-plane"/></svg></div>
   <div class="wrap foot__grid">
     <div>
-      <a class="logo logo--foot" href="#inicio" aria-label="Lila Olivo, volver al inicio"><svg viewBox="0 0 120 100" aria-hidden="true"><use href="#lo-mark"/></svg><span class="logo__txt"><span class="logo__name">Lila Olivo</span><small>AGENCIA DE VIAJES</small></span></a>
+      <a class="logo logo--foot" href="#inicio" aria-label="Lila Olivo, volver al inicio"><img class="logo__img" src="assets/logo-lila-olivo.webp" width="1200" height="549" alt="Lila Olivo Viajes y Excursiones"></a>
       <p class="foot__addr">Av. Santoral 129, Fracc. Hacienda San Marcos, C.P. 20298</p>
     </div>
     <nav aria-label="Pie de página" class="foot__nav">
