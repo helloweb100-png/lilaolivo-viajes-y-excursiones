@@ -89,6 +89,8 @@ svg use{pointer-events:none}
 .hdr .logo{padding:4px 8px;margin:-4px -8px;border-radius:14px;transition:background .3s}
 .hdr .logo__img{height:56px}
 .hdr.is-small .logo__img{height:46px}
+@media (min-width:900px) and (max-width:1039px){.hdr__nav a[href="#hoteles"]{display:none}}
+@media (min-width:900px) and (max-width:919px){.hdr .hdr__nav{gap:18px}}
 .hdr__nav,.hdr__cta{display:none}
 .burger{width:46px;height:46px;border-radius:14px;border:0;background:rgba(255,255,255,.8);display:grid;place-content:center;gap:5px;box-shadow:0 0 0 1.5px rgba(23,20,58,.08) inset}
 .burger i{display:block;width:22px;height:2.5px;border-radius:2px;background:var(--ink);transition:transform .35s var(--ease),opacity .2s}
@@ -417,10 +419,9 @@ h3{font:700 1.4rem/1.2 var(--f-h);letter-spacing:-.02em}
 .gi--i{aspect-ratio:1;border-radius:26px}
 .gal__col:nth-child(3) .gi{aspect-ratio:3/4}
 .gal{overflow:clip}
-.gal__hot{margin-top:110px}
-.gal__hot .sec__head{margin-bottom:28px}
-.gal__hot h3{font-size:clamp(1.7rem,4.5vw,2.6rem);line-height:1.1;letter-spacing:-.03em}
-.gal__grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.hot__names{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.hot__names li{padding:9px 18px;border-radius:999px;background:var(--bg);color:var(--purple);font-weight:700;font-size:1rem;box-shadow:0 0 0 1.5px rgba(91,45,126,.2) inset}
+.hot__grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .gi--v{aspect-ratio:4/3;border-radius:26px}
 .resp__list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:960px}
 .resp__card{position:relative;aspect-ratio:1;border-radius:22px;background:#fff;box-shadow:var(--sh)}
@@ -555,8 +556,7 @@ h3{font:700 1.4rem/1.2 var(--f-h);letter-spacing:-.02em}
   .gal__col:nth-child(3) .gi--g{aspect-ratio:1}
   .gal__col:nth-child(3) .gi--h{aspect-ratio:3/4}
   .gal__col:nth-child(3) .gi--i{aspect-ratio:1}
-  .gal__hot{margin-top:150px}
-  .gal__grid{grid-template-columns:repeat(3,1fr);gap:22px}
+  .hot__grid{grid-template-columns:repeat(3,1fr);gap:22px}
   .contact__grid{grid-template-columns:1.1fr .9fr;gap:34px;align-items:start}
   .form{padding:36px}
   .foot__grid{grid-template-columns:1.2fr 1.3fr auto;align-items:center}
